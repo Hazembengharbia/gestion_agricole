@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "676097360759",
+    "project_id": "g-agricole",
+    "storage_bucket": "g-agricole.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676097360759:android:4da2f0719bad803cd35772",
+        "android_client_info": {
+          "package_name": "com.example.g_agricole"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "676097360759-m612mba01jeiuibga16jbljojoih73js.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvqafmR5EIA52vLPP4qes9Pp1LXmYgE8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "676097360759-m612mba01jeiuibga16jbljojoih73js.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
